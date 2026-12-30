@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raj Sawant — Portfolio</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #16202e;
+      background: #f4f6fa;
+    }
+    header {
+      background: linear-gradient(120deg, #0f1b2d, #1d3a5f);
+      color: #fff;
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+    }
+    h1 { margin: 0 0 .5rem; font-size: 2.4rem; letter-spacing: .02em; }
+    header p { margin: .2rem 0; color: #c9d6e8; }
+    main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 {
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: #1d3a5f;
+      border-bottom: 2px solid #d7e1ee;
+      padding-bottom: .4rem;
+    }
+    .skills { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .skills span {
+      background: #fff;
+      border: 1px solid #d7e1ee;
+      border-radius: 999px;
+      padding: .35rem .8rem;
+      font-size: .9rem;
+    }
+    article {
+      background: #fff;
+      border: 1px solid #e2e8f2;
+      border-left: 4px solid #1d3a5f;
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1rem;
+    }
+    article h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
+    article p { margin: 0; color: #45536a; line-height: 1.5; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #6b7688;
+      font-size: .85rem;
+    }
+    a { color: #1d5fa8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Raj Sawant</h1>
+    <p>Engineering student · Cloud &amp; full-stack learner</p>
+    <p>Hosted on Amazon S3 static website hosting (ap-south-1)</p>
+  </header>
+  <main>
+    <section>
+      <h2>About</h2>
+      <p>
+        I build and deploy things end to end — from HTML pages served by Apache on
+        an EC2 Ubuntu instance, to static sites hosted straight out of an S3
+        bucket. Currently working through an AWS-focused internship program
+        covering cloud fundamentals, IAM, EC2, and S3.
+      </p>
+    </section>
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML / CSS</span>
+        <span>JavaScript basics</span>
+        <span>Python</span>
+        <span>AWS EC2</span>
+        <span>Amazon S3</span>
+        <span>AWS IAM</span>
+        <span>AWS CLI</span>
+        <span>Linux (Ubuntu)</span>
+        <span>Apache</span>
+        <span>SSH / SCP</span>
+      </div>
+    </section>
+    <section>
+      <h2>Projects</h2>
+      <article>
+        <h3>AWS EC2 web deployment</h3>
+        <p>
+          Launched a security-hardened EC2 instance, configured a least-privilege
+          security group (SSH from a single IP, public HTTP), installed Apache,
+          and deployed a static site — verified live over the instance's public IP.
+        </p>
+      </article>
+      <article>
+        <h3>S3-hosted portfolio (this site)</h3>
+        <p>
+          Bucket created and configured with encryption, static website hosting,
+          a public-read bucket policy, and uploaded objects — served directly
+          from the S3 website endpoint.
+        </p>
+      </article>
+      <article>
+        <h3>Smart solar tracker report</h3>
+        <p>
+          Authored the system design and evaluation report for a dual-axis solar
+          tracking prototype; documented the sensing and actuation stack.
+        </p>
+      </article>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:raj@example.com">raj@example.com</a> — replace with your real address before sharing this page.</p>
+    </section>
+  </main>
+  <footer>© Raj Sawant · Deployed with Amazon S3 static website hosting</footer>
+</body>
+</html>
